@@ -2,7 +2,7 @@
 
 پورتفولیو شخصی و معرفی سه داشبورد تحلیلی فارسی.
 
-آدرس سایت: https://mghalamchi.github.io
+آدرس سایت: https://mghalamchi.github.io/MG-potfolio/
 
 ## ساختار
 
